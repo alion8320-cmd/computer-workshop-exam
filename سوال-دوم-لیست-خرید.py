@@ -3,11 +3,11 @@
 try:
     items = ["شیر\n", "نان\n", "تخم مرغ\n", "برنج\n", "روغن\n"]
 
-    f = open("shopping.txt", "w", encoding="utf-8")
+    f = open(r"C:\Users\alieh\Desktop\exam\shopping.txt", "w", encoding="utf-8")
     f.writelines(items)
     f.close()
 
-    f = open("shopping.txt", "r", encoding="utf-8")
+    f = open(r"C:\Users\alieh\Desktop\exam\shopping.txt", "r", encoding="utf-8")
     content = f.read()
     f.close()
 
